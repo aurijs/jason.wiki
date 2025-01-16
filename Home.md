@@ -72,12 +72,12 @@ const postCollection = await db.collection('post')
 ## Documentation
 For detailed information about working with collections and documents, check out:
 
-- [Collections](https://github.com/realfakenerd/jason/wiki/Home/Collection) - Learn about CRUD operations, caching, and schema validation
+- [Collections](./Collection) - Learn about CRUD operations, caching, and schema validation
 
 ## Next Steps
 After setting up your database and collections, you might want to:
 
-- Learn about [collection operations](https://github.com/realfakenerd/jason/wiki/Home/Collection)
+- Learn about [collection operations](./Collection)
 - Set up schema validation
 - Configure metadata tracking
 - Explore caching options
