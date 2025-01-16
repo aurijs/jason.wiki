@@ -35,7 +35,7 @@ const urser = await userCollection.read('id1');
 - Returns null if document doesn't exist
 - Type-safe return values based on your interfaces
 
-## Schema Validation
+### Schema Validation
 
 If you provided a schema during collection creation, the create operation validates your input:
 ```typescript
