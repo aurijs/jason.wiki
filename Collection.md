@@ -1,8 +1,9 @@
 # Collection
 
-The collection have a simple API, it can do CRUD operations, let's get through each one of them.
+Collections in Jason provide a simple CRUD API with built-in caching and optional schema validation.
 
 ## Create
+
 
 To start storing documents inside the collection you'll ne to follow the steps at Wiki Home.
 After that you can store data, it'll ensure the collection file exists, if not, it then tries to create a collection file.
