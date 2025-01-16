@@ -4,20 +4,36 @@
 
 ### Overview
 
-Jason is a tool for building local NoSQL databases with JSON 😉. Built with typescript and no dependencies, it generates a collection and documents inside it.
+Jason is a tool for building local NoSQL databases with JSON 😉. 
+Built with TypeScript and zero dependencies, it generates collections and documents with built-in caching and UUID generation.
+
+### Key Features
+
+- 🔒 Type-safe collections and documents
+- 📁 Local JSON storage
+- 🚀 Zero dependencies
+- 💻 Built with TypeScript
+- ⚡ Built-in document caching
+- 🎯 Automatic UUID generation
+- 🔍 Schema validation support
 
 ### Getting Started
 
-To get started, of course, install it first.
+#### Installation
+
+Choose your preferred package manager:
 
 ```bash
+# Using bun
 bun add -D @aurios/jason
-```
-```bash
+
+# Using pnpm
 pnpm add -D @aurios/jason
 ```
 
-Then you'll need to make interfaces, but skip this if you don't care about Code Completion.
+### Basic setup
+
+Define your interfaces (optional but recommended for type safety):
 ```typescript
 interface User {
   name: string;
@@ -38,23 +54,32 @@ interface IDatabase {
 }
 ```
 
-After making your interface, start your database.
+Initialize your database:
 ```typescript
-// usually on a '.src/db.ts' file
+// usually in 'src/db.ts'
+import { JasonDB } from '@aurios/jason'
 
-import {JasonDB} from '@aurios/jason"
-const db = new JasonDB<IDatabase>('my-awesome-database'); // defaults to db
+const db = new JasonDB<IDatabase>('my-awesome-database') // defaults to 'db'
 ```
 
-Now make you big collections, it'll infere the types from `IDatabase`.
+Create collections
 ```typescript
-
-const userCollection = await db.collection('user');
-const postCollection = await db.collection('post');
+// Collections are fully typed based on your interfaces!
+const userCollection = await db.collection('user')
+const postCollection = await db.collection('post')
 ```
 
-The user and post collections will be correctly typed.
-Even database keys can autocomplete.
+## Documentation
+For detailed information about working with collections and documents, check out:
 
+- [Collections](https://github.com/realfakenerd/jason/wiki/Home/Collection) - Learn about CRUD operations, caching, and schema validation
 
+## Next Steps
+After setting up your database and collections, you might want to:
 
+- Learn about [collection operations](https://github.com/realfakenerd/jason/wiki/Home/Collection)
+- Set up schema validation
+- Configure metadata tracking
+- Explore caching options
+
+For more detailed examples and API documentation, check out the other wiki pages.
