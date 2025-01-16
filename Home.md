@@ -31,7 +31,7 @@ bun add -D @aurios/jason
 pnpm add -D @aurios/jason
 ```
 
-### Basic setup
+#### Basic setup
 
 Define your interfaces (optional but recommended for type safety):
 ```typescript
